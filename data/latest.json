@@ -473,6 +473,27 @@
   ],
   "news_stocks": [
     {
+      "code": "2330",
+      "name": "台積電",
+      "sector": "半導體",
+      "sentiment": "偏空",
+      "events": [
+        "法人買賣超",
+        "社群熱議",
+        "總經/政策"
+      ],
+      "sources": [
+        "PTT-Stock板",
+        "TWSE-三大法人",
+        "中央社-財經",
+        "自由財經",
+        "鉅亨網-台股",
+        "鉅亨網-美股國際",
+        "鉅亨網-頭條"
+      ],
+      "sources_count": 7
+    },
+    {
       "code": "2027",
       "name": "大成鋼",
       "sector": "鋼鐵",
@@ -491,23 +512,24 @@
       "sources_count": 6
     },
     {
-      "code": "2330",
-      "name": "台積電",
-      "sector": "半導體",
-      "sentiment": "偏空",
+      "code": "2486",
+      "name": "一詮",
+      "sector": "光電",
+      "sentiment": "偏多",
       "events": [
+        "擴產投資",
+        "法說會",
         "營收",
-        "總經/政策",
-        "訂單"
+        "訂單",
+        "財報"
       ],
       "sources": [
-        "中央社-財經",
+        "MOPS-上市重大訊息",
         "經濟日報-即時",
-        "自由財經",
         "鉅亨網-台股",
-        "鉅亨網-美股國際"
+        "鉅亨網-頭條"
       ],
-      "sources_count": 5
+      "sources_count": 4
     },
     {
       "code": "2887",
@@ -527,6 +549,37 @@
       "sources_count": 4
     },
     {
+      "code": "2881",
+      "name": "富邦金",
+      "sector": "金融",
+      "sentiment": "中性",
+      "events": [],
+      "sources": [
+        "MOPS-上市重大訊息",
+        "自由財經",
+        "鉅亨網-台股",
+        "鉅亨網-頭條"
+      ],
+      "sources_count": 4
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "sector": "金融",
+      "sentiment": "偏多",
+      "events": [
+        "營收",
+        "總經/政策",
+        "財報"
+      ],
+      "sources": [
+        "MOPS-上市重大訊息",
+        "經濟日報-即時",
+        "鉅亨網-台股"
+      ],
+      "sources_count": 3
+    },
+    {
       "code": "2317",
       "name": "鴻海",
       "sector": "AI伺服器",
@@ -536,74 +589,8 @@
         "訂單"
       ],
       "sources": [
-        "經濟日報-即時",
         "鉅亨網-台股",
         "鉅亨網-美股國際",
-        "鉅亨網-頭條"
-      ],
-      "sources_count": 4
-    },
-    {
-      "code": "2883",
-      "name": "凱基金",
-      "sector": "金融",
-      "sentiment": "偏多",
-      "events": [
-        "法人買賣超",
-        "營收",
-        "社群熱議"
-      ],
-      "sources": [
-        "MOPS-上市重大訊息",
-        "PTT-Stock板",
-        "TWSE-三大法人"
-      ],
-      "sources_count": 3
-    },
-    {
-      "code": "2409",
-      "name": "友達",
-      "sector": "面板",
-      "sentiment": "偏多",
-      "events": [
-        "法人買賣超"
-      ],
-      "sources": [
-        "MOPS-上市重大訊息",
-        "TWSE-三大法人",
-        "鉅亨網-台股"
-      ],
-      "sources_count": 3
-    },
-    {
-      "code": "2882",
-      "name": "國泰金",
-      "sector": "金融",
-      "sentiment": "偏多",
-      "events": [
-        "法人買賣超",
-        "營收",
-        "財報"
-      ],
-      "sources": [
-        "MOPS-上市重大訊息",
-        "TWSE-三大法人",
-        "鉅亨網-台股"
-      ],
-      "sources_count": 3
-    },
-    {
-      "code": "2344",
-      "name": "華邦電",
-      "sector": "記憶體",
-      "sentiment": "中性",
-      "events": [
-        "營收",
-        "目標價/評等"
-      ],
-      "sources": [
-        "MOPS-上市月營收",
-        "鉅亨網-台股",
         "鉅亨網-頭條"
       ],
       "sources_count": 3
@@ -622,6 +609,34 @@
       "sources_count": 3
     },
     {
+      "code": "2029",
+      "name": "盛餘",
+      "sector": "鋼鐵",
+      "sentiment": "中性",
+      "events": [],
+      "sources": [
+        "鉅亨網-台股",
+        "鉅亨網-美股國際",
+        "鉅亨網-頭條"
+      ],
+      "sources_count": 3
+    },
+    {
+      "code": "2883",
+      "name": "凱基金",
+      "sector": "金融",
+      "sentiment": "中性",
+      "events": [
+        "法人買賣超",
+        "營收"
+      ],
+      "sources": [
+        "MOPS-上市重大訊息",
+        "TWSE-三大法人"
+      ],
+      "sources_count": 2
+    },
+    {
       "code": "4958",
       "name": "臻鼎-KY",
       "sector": "電子零組件",
@@ -636,17 +651,16 @@
       "sources_count": 2
     },
     {
-      "code": "2884",
-      "name": "玉山金",
-      "sector": "金融",
-      "sentiment": "偏空",
+      "code": "2412",
+      "name": "中華電",
+      "sector": "電信",
+      "sentiment": "偏多",
       "events": [
-        "法人買賣超",
-        "目標價/評等"
+        "法人買賣超"
       ],
       "sources": [
         "TWSE-三大法人",
-        "鉅亨網-台股"
+        "自由財經"
       ],
       "sources_count": 2
     },
@@ -679,9 +693,49 @@
       "sources_count": 2
     },
     {
-      "code": "2891",
-      "name": "中信金",
-      "sector": "金融",
+      "code": "2409",
+      "name": "友達",
+      "sector": "面板",
+      "sentiment": "中性",
+      "events": [],
+      "sources": [
+        "MOPS-上市重大訊息",
+        "鉅亨網-台股"
+      ],
+      "sources_count": 2
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "sector": "塑化",
+      "sentiment": "中性",
+      "events": [
+        "法人買賣超"
+      ],
+      "sources": [
+        "TWSE-三大法人",
+        "自由財經"
+      ],
+      "sources_count": 2
+    },
+    {
+      "code": "2618",
+      "name": "長榮航",
+      "sector": "航空",
+      "sentiment": "中性",
+      "events": [
+        "法人買賣超"
+      ],
+      "sources": [
+        "TWSE-三大法人",
+        "自由財經"
+      ],
+      "sources_count": 2
+    },
+    {
+      "code": "3231",
+      "name": "緯創",
+      "sector": "AI伺服器",
       "sentiment": "中性",
       "events": [
         "法人買賣超"
@@ -693,25 +747,14 @@
       "sources_count": 2
     },
     {
-      "code": "6142",
-      "name": "友勁",
-      "sector": "通信網路",
-      "sentiment": "偏多",
-      "events": [],
-      "sources": [
-        "鉅亨網-台股",
-        "鉅亨網-頭條"
-      ],
-      "sources_count": 2
-    },
-    {
-      "code": "2886",
-      "name": "兆豐金",
-      "sector": "金融",
+      "code": "2603",
+      "name": "長榮",
+      "sector": "航運",
       "sentiment": "偏多",
       "events": [
         "法人買賣超",
-        "目標價/評等"
+        "目標價/評等",
+        "財報"
       ],
       "sources": [
         "TWSE-三大法人",
@@ -720,54 +763,16 @@
       "sources_count": 2
     },
     {
-      "code": "3189",
-      "name": "景碩",
-      "sector": "PCB/載板",
-      "sentiment": "偏空",
-      "events": [],
-      "sources": [
-        "MOPS-上市重大訊息",
-        "鉅亨網-頭條"
-      ],
-      "sources_count": 2
-    },
-    {
-      "code": "2425",
-      "name": "承啟",
-      "sector": "電腦及週邊",
-      "sentiment": "偏空",
-      "events": [
-        "營收"
-      ],
-      "sources": [
-        "MOPS-上市月營收",
-        "鉅亨網-台股"
-      ],
-      "sources_count": 2
-    },
-    {
-      "code": "3055",
-      "name": "蔚華科",
-      "sector": "電子通路",
-      "sentiment": "偏多",
-      "events": [],
-      "sources": [
-        "MOPS-上市重大訊息",
-        "自由財經"
-      ],
-      "sources_count": 2
-    },
-    {
-      "code": "2465",
-      "name": "麗臺",
-      "sector": "電腦及週邊",
+      "code": "1711",
+      "name": "永光",
+      "sector": "化學",
       "sentiment": "偏多",
       "events": [
-        "營收"
+        "併購/募資"
       ],
       "sources": [
-        "MOPS-上市月營收",
-        "MOPS-上市重大訊息"
+        "MOPS-上市重大訊息",
+        "經濟日報-即時"
       ],
       "sources_count": 2
     }
@@ -787,7 +792,7 @@
   "upstream_dates": {
     "rotation": "2026-12-15",
     "momentum": "2026-12-15",
-    "news": "2026-12-14",
+    "news": "2026-12-15",
     "swing": "2026-12-15"
   }
 }
