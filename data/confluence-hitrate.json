@@ -1,7 +1,6 @@
 {
-  "asof": "2026-12-18",
+  "asof": "2026-12-21",
   "plan_dates": [
-    "2026-09-17",
     "2026-09-18",
     "2026-09-21",
     "2026-09-22",
@@ -60,14 +59,15 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
   ],
   "min_sample": 30,
   "min_days": 20,
   "cost_round": 0.006,
   "horizon": 5,
-  "n_signals": 149,
-  "n_completed": 149,
+  "n_signals": 146,
+  "n_completed": 146,
   "n_pending": 0,
   "n_no_price": 0,
   "n_no_bench": 0,
@@ -123,11 +123,11 @@
       "sample_ok": false
     },
     "yellow": {
-      "n": 30,
-      "n_days": 7,
-      "win_rate": 0.467,
-      "mean_return": -8.4e-05,
-      "mean_excess": 0.020243,
+      "n": 27,
+      "n_days": 6,
+      "win_rate": 0.481,
+      "mean_return": 0.000963,
+      "mean_excess": 0.027316,
       "worst": -0.174992,
       "sample_ok": false
     },
@@ -143,20 +143,20 @@
   },
   "by_rightside": {
     "yes": {
-      "n": 127,
-      "n_days": 21,
-      "win_rate": 0.449,
-      "mean_return": 0.007541,
-      "mean_excess": 0.023637,
+      "n": 125,
+      "n_days": 20,
+      "win_rate": 0.448,
+      "mean_return": 0.00747,
+      "mean_excess": 0.024366,
       "worst": -0.174992,
       "sample_ok": true
     },
     "no": {
-      "n": 22,
-      "n_days": 5,
-      "win_rate": 0.591,
-      "mean_return": 0.049912,
-      "mean_excess": 0.042493,
+      "n": 21,
+      "n_days": 4,
+      "win_rate": 0.619,
+      "mean_return": 0.054787,
+      "mean_excess": 0.04863,
       "worst": -0.082404,
       "sample_ok": false
     }
