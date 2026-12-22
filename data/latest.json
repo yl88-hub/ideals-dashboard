@@ -1,438 +1,428 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "star_basis": "rightside_rank",
   "market": {
     "light": "red",
-    "taiex": 39521.0,
-    "taiex_r5": 0.067,
-    "ma20": 39105.0,
-    "ma60": 43145.0,
-    "adv_ratio": 0.799,
-    "above_ma20": 0.598,
-    "conc3": 0.595,
+    "taiex": 38667.0,
+    "taiex_r5": 0.071,
+    "ma20": 39033.0,
+    "ma60": 42993.0,
+    "adv_ratio": 0.419,
+    "above_ma20": 0.5760000000000001,
+    "conc3": 0.604,
     "advice": "紅燈環境，暫停新多單；持股照各自停損處理，燈號本身不是出場理由",
-    "ma200": 42172.38,
-    "index_advice": "加權跌破 MA200（-6.3%）：大盤部位減碼或空手，重新站上再回補"
+    "ma200": 42194.1,
+    "index_advice": "加權跌破 MA200（-8.4%）：大盤部位減碼或空手，重新站上再回補"
   },
   "hot_sectors": [
     {
-      "name": "其他電子",
-      "stage": "初升",
-      "share": 0.059000000000000004,
-      "share_z": 2.45,
-      "share_d5": 0.02,
-      "rs5": null,
-      "score": 84.0,
-      "heat_days": 2
-    },
-    {
       "name": "通信網路",
       "stage": "過熱",
-      "share": 0.057999999999999996,
-      "share_z": 1.7,
-      "share_d5": 0.013000000000000001,
+      "share": 0.08900000000000001,
+      "share_z": 3.43,
+      "share_d5": 0.045,
       "rs5": null,
-      "score": 82.0,
-      "heat_days": 6
-    },
-    {
-      "name": "電腦及週邊",
-      "stage": "主升",
-      "share": 0.094,
-      "share_z": 1.99,
-      "share_d5": 0.027999999999999997,
-      "rs5": null,
-      "score": 81.0,
-      "heat_days": 4
+      "score": 98.0,
+      "heat_days": 7
     },
     {
       "name": "電機機械",
       "stage": "過熱",
       "share": 0.054000000000000006,
-      "share_z": 3.0,
-      "share_d5": 0.025,
+      "share_z": 2.35,
+      "share_d5": 0.027999999999999997,
       "rs5": null,
-      "score": 78.0,
-      "heat_days": 6
+      "score": 93.0,
+      "heat_days": 7
     },
     {
-      "name": "資訊服務",
+      "name": "汽車",
       "stage": "—",
-      "share": 0.015,
-      "share_z": 0.26,
+      "share": 0.003,
+      "share_z": 2.77,
       "share_d5": 0.001,
       "rs5": null,
-      "score": 78.0,
-      "heat_days": 1
+      "score": 86.0,
+      "heat_days": 3
     },
     {
-      "name": "建材營造",
-      "stage": "主升",
-      "share": 0.009000000000000001,
-      "share_z": 3.4,
-      "share_d5": 0.006999999999999999,
+      "name": "電腦及週邊",
+      "stage": "過熱",
+      "share": 0.08900000000000001,
+      "share_z": 1.61,
+      "share_d5": 0.028999999999999998,
       "rs5": null,
-      "score": 74.0,
-      "heat_days": 4
+      "score": 77.0,
+      "heat_days": 5
     },
     {
       "name": "電子通路",
       "stage": "主升",
-      "share": 0.013000000000000001,
-      "share_z": 1.14,
-      "share_d5": 0.008,
+      "share": 0.011000000000000001,
+      "share_z": 1.17,
+      "share_d5": 0.006,
+      "rs5": null,
+      "score": 76.0,
+      "heat_days": 5
+    },
+    {
+      "name": "運動休閒",
+      "stage": "—",
+      "share": 0.002,
+      "share_z": 1.08,
+      "share_d5": 0.0,
       "rs5": null,
       "score": 74.0,
       "heat_days": 4
     },
     {
+      "name": "資訊服務",
+      "stage": "—",
+      "share": 0.016,
+      "share_z": 0.46,
+      "share_d5": -0.006,
+      "rs5": null,
+      "score": 74.0,
+      "heat_days": 2
+    },
+    {
+      "name": "其他電子",
+      "stage": "—",
+      "share": 0.043,
+      "share_z": 0.25,
+      "share_d5": 0.003,
+      "rs5": null,
+      "score": 68.0,
+      "heat_days": 3
+    },
+    {
+      "name": "數位雲端",
+      "stage": "主升",
+      "share": 0.013000000000000001,
+      "share_z": 0.54,
+      "share_d5": -0.01,
+      "rs5": null,
+      "score": 66.0,
+      "heat_days": 1
+    },
+    {
+      "name": "居家生活",
+      "stage": "—",
+      "share": 0.0,
+      "share_z": 0.7,
+      "share_d5": -0.0,
+      "rs5": null,
+      "score": 66.0,
+      "heat_days": 1
+    },
+    {
+      "name": "生技醫療",
+      "stage": "退潮",
+      "share": 0.009000000000000001,
+      "share_z": -0.02,
+      "share_d5": -0.002,
+      "rs5": null,
+      "score": 62.0,
+      "heat_days": 0
+    },
+    {
       "name": "航運",
       "stage": "退潮",
-      "share": 0.018000000000000002,
-      "share_z": -0.07,
-      "share_d5": -0.001,
+      "share": 0.012,
+      "share_z": -0.7,
+      "share_d5": -0.006,
       "rs5": null,
-      "score": 64.0,
+      "score": 57.0,
       "heat_days": 0
     },
     {
       "name": "油電燃氣",
       "stage": "—",
       "share": 0.005,
-      "share_z": 0.32,
-      "share_d5": 0.001,
+      "share_z": 1.59,
+      "share_d5": 0.002,
       "rs5": null,
-      "score": 63.0,
-      "heat_days": 2
-    },
-    {
-      "name": "汽車",
-      "stage": "—",
-      "share": 0.003,
-      "share_z": 1.03,
-      "share_d5": 0.001,
-      "rs5": null,
-      "score": 62.0,
-      "heat_days": 2
-    },
-    {
-      "name": "塑膠",
-      "stage": "—",
-      "share": 0.031,
-      "share_z": 0.04,
-      "share_d5": -0.005,
-      "rs5": null,
-      "score": 61.0,
-      "heat_days": 2
-    },
-    {
-      "name": "運動休閒",
-      "stage": "—",
-      "share": 0.002,
-      "share_z": 1.29,
-      "share_d5": 0.001,
-      "rs5": null,
-      "score": 60.0,
+      "score": 56.0,
       "heat_days": 3
     },
     {
       "name": "橡膠",
       "stage": "—",
       "share": 0.002,
-      "share_z": 2.88,
+      "share_z": 2.29,
       "share_d5": 0.001,
       "rs5": null,
-      "score": 58.0,
-      "heat_days": 2
+      "score": 56.0,
+      "heat_days": 3
     },
     {
-      "name": "數位雲端",
+      "name": "半導體",
       "stage": "—",
-      "share": 0.006,
-      "share_z": -0.44,
-      "share_d5": -0.006,
+      "share": 0.325,
+      "share_z": -1.3,
+      "share_d5": -0.040999999999999995,
       "rs5": null,
       "score": 53.0,
       "heat_days": 0
     },
     {
-      "name": "金融保險",
-      "stage": "初升",
-      "share": 0.069,
-      "share_z": 1.14,
-      "share_d5": 0.032,
-      "rs5": null,
-      "score": 52.0,
-      "heat_days": 2
-    },
-    {
-      "name": "半導體",
-      "stage": "—",
-      "share": 0.321,
-      "share_z": -1.22,
-      "share_d5": -0.03,
-      "rs5": null,
-      "score": 50.0,
-      "heat_days": 0
-    },
-    {
-      "name": "居家生活",
-      "stage": "—",
-      "share": 0.0,
-      "share_z": -0.17,
-      "share_d5": -0.0,
-      "rs5": null,
-      "score": 50.0,
-      "heat_days": 0
-    },
-    {
-      "name": "紡織纖維",
+      "name": "建材營造",
       "stage": "—",
       "share": 0.003,
-      "share_z": -0.11,
+      "share_z": 0.3,
       "share_d5": 0.001,
       "rs5": null,
-      "score": 47.0,
-      "heat_days": 0
+      "score": 50.0,
+      "heat_days": 5
     },
     {
-      "name": "食品",
+      "name": "其他",
       "stage": "—",
-      "share": 0.002,
-      "share_z": 0.0,
-      "share_d5": 0.001,
+      "share": 0.004,
+      "share_z": -0.63,
+      "share_d5": -0.0,
       "rs5": null,
       "score": 44.0,
-      "heat_days": 1
-    },
-    {
-      "name": "光電",
-      "stage": "退潮",
-      "share": 0.027000000000000003,
-      "share_z": -1.47,
-      "share_d5": -0.004,
-      "rs5": null,
-      "score": 42.0,
-      "heat_days": 0
-    },
-    {
-      "name": "水泥",
-      "stage": "—",
-      "share": 0.001,
-      "share_z": -0.38,
-      "share_d5": -0.0,
-      "rs5": null,
-      "score": 42.0,
-      "heat_days": 0
-    },
-    {
-      "name": "觀光餐旅",
-      "stage": "—",
-      "share": 0.0,
-      "share_z": -0.41,
-      "share_d5": -0.0,
-      "rs5": null,
-      "score": 38.0,
-      "heat_days": 0
-    },
-    {
-      "name": "化學",
-      "stage": "—",
-      "share": 0.002,
-      "share_z": -1.32,
-      "share_d5": -0.001,
-      "rs5": null,
-      "score": 38.0,
-      "heat_days": 0
-    },
-    {
-      "name": "鋼鐵",
-      "stage": "—",
-      "share": 0.003,
-      "share_z": -0.19,
-      "share_d5": 0.0,
-      "rs5": null,
-      "score": 37.0,
-      "heat_days": 0
-    },
-    {
-      "name": "電子零組件",
-      "stage": "退潮",
-      "share": 0.18,
-      "share_z": -0.95,
-      "share_d5": -0.073,
-      "rs5": null,
-      "score": 37.0,
-      "heat_days": 0
-    },
-    {
-      "name": "貿易百貨",
-      "stage": "—",
-      "share": 0.001,
-      "share_z": -0.34,
-      "share_d5": 0.0,
-      "rs5": null,
-      "score": 37.0,
-      "heat_days": 0
-    },
-    {
-      "name": "造紙",
-      "stage": "—",
-      "share": 0.0,
-      "share_z": -0.41,
-      "share_d5": -0.0,
-      "rs5": null,
-      "score": 34.0,
-      "heat_days": 0
-    },
-    {
-      "name": "生技醫療",
-      "stage": "退潮",
-      "share": 0.006999999999999999,
-      "share_z": -0.44,
-      "share_d5": -0.005,
-      "rs5": null,
-      "score": 32.0,
       "heat_days": 0
     },
     {
       "name": "綠能環保",
       "stage": "—",
       "share": 0.001,
-      "share_z": -1.17,
+      "share_z": -1.38,
       "share_d5": -0.001,
       "rs5": null,
-      "score": 31.0,
+      "score": 44.0,
+      "heat_days": 0
+    },
+    {
+      "name": "金融保險",
+      "stage": "初升",
+      "share": 0.061,
+      "share_z": 1.33,
+      "share_d5": 0.024,
+      "rs5": null,
+      "score": 44.0,
+      "heat_days": 3
+    },
+    {
+      "name": "電子零組件",
+      "stage": "—",
+      "share": 0.19,
+      "share_z": -1.32,
+      "share_d5": -0.045,
+      "rs5": null,
+      "score": 43.0,
+      "heat_days": 0
+    },
+    {
+      "name": "貿易百貨",
+      "stage": "—",
+      "share": 0.001,
+      "share_z": -0.89,
+      "share_d5": -0.0,
+      "rs5": null,
+      "score": 43.0,
+      "heat_days": 0
+    },
+    {
+      "name": "食品",
+      "stage": "—",
+      "share": 0.002,
+      "share_z": -0.05,
+      "share_d5": 0.0,
+      "rs5": null,
+      "score": 41.0,
+      "heat_days": 0
+    },
+    {
+      "name": "鋼鐵",
+      "stage": "—",
+      "share": 0.002,
+      "share_z": -1.16,
+      "share_d5": -0.001,
+      "rs5": null,
+      "score": 39.0,
       "heat_days": 0
     },
     {
       "name": "電器電纜",
       "stage": "—",
-      "share": 0.001,
-      "share_z": -0.41,
-      "share_d5": 0.0,
+      "share": 0.0,
+      "share_z": -1.29,
+      "share_d5": -0.0,
       "rs5": null,
-      "score": 29.0,
+      "score": 38.0,
       "heat_days": 0
     },
     {
-      "name": "其他",
+      "name": "紡織纖維",
       "stage": "—",
-      "share": 0.005,
-      "share_z": -0.44,
+      "share": 0.002,
+      "share_z": -0.41,
       "share_d5": -0.0,
       "rs5": null,
-      "score": 27.0,
+      "score": 37.0,
+      "heat_days": 0
+    },
+    {
+      "name": "塑膠",
+      "stage": "退潮",
+      "share": 0.026000000000000002,
+      "share_z": -1.1,
+      "share_d5": -0.006999999999999999,
+      "rs5": null,
+      "score": 37.0,
+      "heat_days": 0
+    },
+    {
+      "name": "光電",
+      "stage": "—",
+      "share": 0.025,
+      "share_z": -1.86,
+      "share_d5": -0.008,
+      "rs5": null,
+      "score": 34.0,
+      "heat_days": 0
+    },
+    {
+      "name": "化學",
+      "stage": "—",
+      "share": 0.001,
+      "share_z": -1.72,
+      "share_d5": -0.001,
+      "rs5": null,
+      "score": 30.0,
       "heat_days": 0
     },
     {
       "name": "玻璃陶瓷",
       "stage": "退潮",
       "share": 0.008,
-      "share_z": -1.14,
-      "share_d5": -0.013999999999999999,
+      "share_z": -1.2,
+      "share_d5": -0.012,
       "rs5": null,
-      "score": 11.0,
+      "score": 21.0,
+      "heat_days": 0
+    },
+    {
+      "name": "造紙",
+      "stage": "—",
+      "share": 0.0,
+      "share_z": -1.42,
+      "share_d5": -0.0,
+      "rs5": null,
+      "score": 19.0,
+      "heat_days": 0
+    },
+    {
+      "name": "觀光餐旅",
+      "stage": "—",
+      "share": 0.0,
+      "share_z": -1.55,
+      "share_d5": -0.0,
+      "rs5": null,
+      "score": 13.0,
+      "heat_days": 0
+    },
+    {
+      "name": "水泥",
+      "stage": "—",
+      "share": 0.0,
+      "share_z": -1.46,
+      "share_d5": -0.001,
+      "rs5": null,
+      "score": 12.0,
       "heat_days": 0
     }
   ],
   "theme_sectors": [
     {
-      "name": "機器人 / 智慧製造",
-      "stage": "過熱",
-      "share": 0.048,
-      "share_z": 3.57,
-      "share_d5": 0.038,
-      "rs5": null,
-      "score": 82.0,
-      "heat_days": 15
-    },
-    {
       "name": "低軌衛星 / 無人機",
       "stage": "過熱",
-      "share": 0.037000000000000005,
-      "share_z": 1.35,
-      "share_d5": 0.009000000000000001,
+      "share": 0.057,
+      "share_z": 2.44,
+      "share_d5": 0.027000000000000003,
       "rs5": null,
-      "score": 77.0,
-      "heat_days": 6
+      "score": 97.0,
+      "heat_days": 7
+    },
+    {
+      "name": "機器人 / 智慧製造",
+      "stage": "過熱",
+      "share": 0.039,
+      "share_z": 2.14,
+      "share_d5": 0.026000000000000002,
+      "rs5": null,
+      "score": 94.0,
+      "heat_days": 16
     },
     {
       "name": "AI 伺服器 / 代工",
       "stage": "主升",
-      "share": 0.057999999999999996,
-      "share_z": 1.27,
-      "share_d5": 0.024,
+      "share": 0.052000000000000005,
+      "share_z": 0.78,
+      "share_d5": 0.018000000000000002,
       "rs5": null,
-      "score": 77.0,
-      "heat_days": 4
-    },
-    {
-      "name": "重電綠能 / 電線電纜",
-      "stage": "—",
-      "share": 0.004,
-      "share_z": 0.44,
-      "share_d5": 0.002,
-      "rs5": null,
-      "score": 74.0,
-      "heat_days": 3
+      "score": 76.0,
+      "heat_days": 5
     },
     {
       "name": "CPO / 矽光子",
       "stage": "—",
-      "share": 0.022000000000000002,
-      "share_z": 0.2,
-      "share_d5": -0.003,
+      "share": 0.024,
+      "share_z": 0.47,
+      "share_d5": 0.009000000000000001,
       "rs5": null,
-      "score": 68.0,
+      "score": 64.0,
+      "heat_days": 2
+    },
+    {
+      "name": "其他",
+      "stage": "—",
+      "share": 0.622,
+      "share_z": 0.32,
+      "share_d5": 0.003,
+      "rs5": null,
+      "score": 54.0,
       "heat_days": 1
     },
     {
-      "name": "散熱模組",
+      "name": "重電綠能 / 電線電纜",
       "stage": "—",
-      "share": 0.028999999999999998,
-      "share_z": 0.12,
-      "share_d5": -0.013999999999999999,
+      "share": 0.003,
+      "share_z": 0.23,
+      "share_d5": 0.0,
       "rs5": null,
-      "score": 46.0,
-      "heat_days": 8
+      "score": 54.0,
+      "heat_days": 4
     },
     {
       "name": "半導體設備 / 耗材",
       "stage": "—",
       "share": 0.0,
-      "share_z": -1.46,
+      "share_z": -1.15,
       "share_d5": -0.0,
       "rs5": null,
-      "score": 44.0,
+      "score": 46.0,
+      "heat_days": 0
+    },
+    {
+      "name": "散熱模組",
+      "stage": "退潮",
+      "share": 0.022000000000000002,
+      "share_z": -0.87,
+      "share_d5": -0.011000000000000001,
+      "rs5": null,
+      "score": 37.0,
       "heat_days": 0
     },
     {
       "name": "CoWoS 先進封裝",
-      "stage": "退潮",
-      "share": 0.09300000000000001,
-      "share_z": -1.02,
-      "share_d5": -0.016,
-      "rs5": null,
-      "score": 43.0,
-      "heat_days": 0
-    },
-    {
-      "name": "其他",
-      "stage": "退潮",
-      "share": 0.62,
-      "share_z": -0.11,
-      "share_d5": -0.009000000000000001,
-      "rs5": null,
-      "score": 42.0,
-      "heat_days": 0
-    },
-    {
-      "name": "PCB / 載板",
-      "stage": "退潮",
-      "share": 0.08800000000000001,
-      "share_z": -0.89,
-      "share_d5": -0.03,
+      "stage": "—",
+      "share": 0.078,
+      "share_z": -1.43,
+      "share_d5": -0.055,
       "rs5": null,
       "score": 27.0,
       "heat_days": 0
@@ -441,10 +431,20 @@
       "name": "特用化學品",
       "stage": "—",
       "share": 0.0,
-      "share_z": -1.69,
+      "share_z": -1.34,
       "share_d5": -0.0,
       "rs5": null,
-      "score": 20.0,
+      "score": 26.0,
+      "heat_days": 0
+    },
+    {
+      "name": "PCB / 載板",
+      "stage": "退潮",
+      "share": 0.10099999999999999,
+      "share_z": -0.89,
+      "share_d5": -0.016,
+      "rs5": null,
+      "score": 24.0,
       "heat_days": 0
     }
   ],
@@ -453,184 +453,184 @@
   "ai_briefing": null,
   "momentum_top": [
     {
-      "code": "3260",
-      "name": "威剛",
-      "close": 329.5,
-      "ret_5d": 0.3154,
-      "vol_ratio": 4.18,
-      "score": 152.7,
-      "signals": "MACD↑,RSI強,均線多頭,20日新高"
-    },
-    {
-      "code": "6285",
-      "name": "啟碁",
-      "close": 277.0,
-      "ret_5d": 0.35450000000000004,
-      "vol_ratio": 2.82,
-      "score": 124.9,
-      "signals": "MACD↑,RSI強,均線多頭,20日新高"
-    },
-    {
       "code": "2049",
       "name": "上銀",
-      "close": 382.5,
-      "ret_5d": 0.3468,
-      "vol_ratio": 2.24,
-      "score": 121.1,
+      "close": 411.0,
+      "ret_5d": 0.5,
+      "vol_ratio": 3.29,
+      "score": 179.7,
+      "signals": "MACD↑,RSI強,均線多頭,20日新高"
+    },
+    {
+      "code": "3260",
+      "name": "威剛",
+      "close": 342.0,
+      "ret_5d": 0.293,
+      "vol_ratio": 4.34,
+      "score": 148.2,
+      "signals": "MACD↑,RSI強,均線多頭,20日新高"
+    },
+    {
+      "code": "2379",
+      "name": "瑞昱",
+      "close": 850.0,
+      "ret_5d": 0.3514,
+      "vol_ratio": 2.48,
+      "score": 133.5,
       "signals": "MACD↑,RSI強,均線多頭,20日新高"
     },
     {
       "code": "4576",
       "name": "大銀微系統",
-      "close": 311.0,
-      "ret_5d": 0.38530000000000003,
-      "vol_ratio": 1.25,
-      "score": 103.8,
+      "close": 317.5,
+      "ret_5d": 0.4631,
+      "vol_ratio": 1.38,
+      "score": 129.0,
       "signals": "MACD↑,RSI強,均線多頭,20日新高"
     },
     {
-      "code": "3036",
-      "name": "文曄",
-      "close": 188.5,
-      "ret_5d": 0.1321,
-      "vol_ratio": 4.29,
-      "score": 102.1,
-      "signals": "MACD↑,RSI強,均線多頭"
+      "code": "6285",
+      "name": "啟碁",
+      "close": 279.5,
+      "ret_5d": 0.3215,
+      "vol_ratio": 3.18,
+      "score": 124.2,
+      "signals": "MACD↑,RSI強,均線多頭,20日新高"
     },
     {
-      "code": "8996",
-      "name": "高力",
-      "close": 1395.0,
-      "ret_5d": 0.1974,
-      "vol_ratio": 2.74,
-      "score": 94.2,
+      "code": "6526",
+      "name": "達發",
+      "close": 925.0,
+      "ret_5d": 0.3177,
+      "vol_ratio": 2.44,
+      "score": 117.4,
       "signals": "MACD↑,RSI強,均線多頭,20日新高"
     },
     {
       "code": "6213",
       "name": "聯茂",
-      "close": 458.5,
-      "ret_5d": 0.0663,
-      "vol_ratio": 4.06,
-      "score": 91.7,
+      "close": 435.5,
+      "ret_5d": 0.0175,
+      "vol_ratio": 5.24,
+      "score": 103.0,
       "signals": "—"
-    },
-    {
-      "code": "2464",
-      "name": "盟立",
-      "close": 195.5,
-      "ret_5d": 0.2572,
-      "vol_ratio": 1.86,
-      "score": 89.7,
-      "signals": "MACD↑,RSI強,均線多頭"
-    },
-    {
-      "code": "7750",
-      "name": "新代",
-      "close": 1630.0,
-      "ret_5d": 0.2302,
-      "vol_ratio": 2.68,
-      "score": 87.1,
-      "signals": "MACD↑,RSI強,均線多頭,20日新高"
     },
     {
       "code": "6669",
       "name": "緯穎",
-      "close": 1675.0,
-      "ret_5d": 0.2007,
-      "vol_ratio": 2.44,
-      "score": 83.6,
+      "close": 1625.0,
+      "ret_5d": 0.1861,
+      "vol_ratio": 2.91,
+      "score": 95.0,
       "signals": "MACD↑,RSI強,均線多頭"
-    },
-    {
-      "code": "2395",
-      "name": "研華",
-      "close": 853.0,
-      "ret_5d": 0.2618,
-      "vol_ratio": 1.75,
-      "score": 78.5,
-      "signals": "MACD↑,RSI超買,均線多頭,20日新高"
-    },
-    {
-      "code": "2379",
-      "name": "瑞昱",
-      "close": 773.0,
-      "ret_5d": 0.1766,
-      "vol_ratio": 1.98,
-      "score": 73.2,
-      "signals": "MACD↑,RSI強,20日新高"
-    },
-    {
-      "code": "2359",
-      "name": "所羅門",
-      "close": 120.0,
-      "ret_5d": 0.2422,
-      "vol_ratio": 1.43,
-      "score": 68.1,
-      "signals": "MACD↑,RSI強,均線多頭,20日新高"
     },
     {
       "code": "2382",
       "name": "廣達",
-      "close": 285.5,
-      "ret_5d": 0.0774,
-      "vol_ratio": 2.85,
-      "score": 68.1,
+      "close": 286.5,
+      "ret_5d": 0.10830000000000001,
+      "vol_ratio": 3.18,
+      "score": 85.1,
       "signals": "MACD↑,RSI強,均線多頭,20日新高"
     },
     {
-      "code": "3661",
-      "name": "世芯-KY",
-      "close": 4695.0,
-      "ret_5d": 0.16210000000000002,
-      "vol_ratio": 1.62,
-      "score": 64.8,
-      "signals": "MACD↑,RSI強,均線多頭,20日新高"
-    },
-    {
-      "code": "3491",
-      "name": "昇達科",
-      "close": 1600.0,
-      "ret_5d": 0.1594,
-      "vol_ratio": 1.32,
-      "score": 55.8,
+      "code": "2395",
+      "name": "研華",
+      "close": 818.0,
+      "ret_5d": 0.2394,
+      "vol_ratio": 2.01,
+      "score": 83.0,
       "signals": "MACD↑,RSI強,均線多頭"
+    },
+    {
+      "code": "2464",
+      "name": "盟立",
+      "close": 191.0,
+      "ret_5d": 0.2323,
+      "vol_ratio": 1.85,
+      "score": 79.5,
+      "signals": "RSI強,均線多頭"
+    },
+    {
+      "code": "3529",
+      "name": "力旺",
+      "close": 4025.0,
+      "ret_5d": 0.2519,
+      "vol_ratio": 1.56,
+      "score": 74.2,
+      "signals": "MACD↑,RSI強,均線多頭,20日新高"
+    },
+    {
+      "code": "2313",
+      "name": "華通",
+      "close": 181.0,
+      "ret_5d": 0.08380000000000001,
+      "vol_ratio": 2.59,
+      "score": 72.4,
+      "signals": "—"
     },
     {
       "code": "6488",
       "name": "環球晶",
-      "close": 569.0,
-      "ret_5d": 0.1589,
-      "vol_ratio": 1.52,
-      "score": 55.1,
-      "signals": "MACD↑,RSI強"
+      "close": 550.0,
+      "ret_5d": 0.1628,
+      "vol_ratio": 1.73,
+      "score": 69.1,
+      "signals": "MACD↑,均線多頭"
     },
     {
-      "code": "3443",
-      "name": "創意",
-      "close": 6800.0,
-      "ret_5d": 0.1362,
-      "vol_ratio": 1.28,
-      "score": 51.5,
+      "code": "3491",
+      "name": "昇達科",
+      "close": 1620.0,
+      "ret_5d": 0.1329,
+      "vol_ratio": 1.47,
+      "score": 59.2,
       "signals": "MACD↑,RSI強,均線多頭"
     },
     {
-      "code": "3189",
-      "name": "景碩",
-      "close": 431.0,
-      "ret_5d": 0.0311,
-      "vol_ratio": 2.13,
-      "score": 49.7,
+      "code": "3105",
+      "name": "穩懋",
+      "close": 575.0,
+      "ret_5d": 0.1477,
+      "vol_ratio": 1.31,
+      "score": 56.0,
+      "signals": "RSI強,均線多頭"
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "close": 104.0,
+      "ret_5d": 0.11230000000000001,
+      "vol_ratio": 1.64,
+      "score": 54.3,
       "signals": "MACD↑"
     },
     {
-      "code": "3324",
-      "name": "雙鴻",
-      "close": 914.0,
-      "ret_5d": 0.13119999999999998,
-      "vol_ratio": 1.34,
-      "score": 44.1,
-      "signals": "MACD↑"
+      "code": "8299",
+      "name": "群聯",
+      "close": 1600.0,
+      "ret_5d": 0.1268,
+      "vol_ratio": 1.71,
+      "score": 53.7,
+      "signals": "—"
+    },
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "close": 4665.0,
+      "ret_5d": 0.1406,
+      "vol_ratio": 1.48,
+      "score": 47.9,
+      "signals": "RSI強,均線多頭"
+    },
+    {
+      "code": "3081",
+      "name": "聯亞",
+      "close": 1490.0,
+      "ret_5d": 0.0916,
+      "vol_ratio": 1.52,
+      "score": 44.5,
+      "signals": "—"
     }
   ],
   "news_stocks": [
@@ -638,86 +638,20 @@
       "code": "2027",
       "name": "大成鋼",
       "sector": "鋼鐵",
-      "sentiment": "偏空",
-      "events": [
-        "總經/政策"
-      ],
-      "sources": [
-        "MoneyDJ-即時",
-        "中央社-財經",
-        "經濟日報-即時",
-        "自由財經",
-        "鉅亨網-台股",
-        "鉅亨網-美股國際",
-        "鉅亨網-頭條"
-      ],
-      "sources_count": 7
-    },
-    {
-      "code": "2330",
-      "name": "台積電",
-      "sector": "半導體",
       "sentiment": "偏多",
       "events": [
-        "社群熱議",
-        "總經/政策"
-      ],
-      "sources": [
-        "PTT-Stock板",
-        "經濟日報-即時",
-        "自由財經",
-        "鉅亨網-台股",
-        "鉅亨網-頭條"
-      ],
-      "sources_count": 5
-    },
-    {
-      "code": "2382",
-      "name": "廣達",
-      "sector": "AI伺服器",
-      "sentiment": "中性",
-      "events": [
-        "法人買賣超",
+        "法說會",
+        "營收",
         "訂單"
       ],
       "sources": [
-        "TWSE-三大法人",
+        "MoneyDJ-即時",
         "中央社-財經",
         "經濟日報-即時",
-        "自由財經"
-      ],
-      "sources_count": 4
-    },
-    {
-      "code": "5007",
-      "name": "三星",
-      "sector": "鋼鐵",
-      "sentiment": "中性",
-      "events": [
-        "訂單",
-        "財報"
-      ],
-      "sources": [
-        "MoneyDJ-即時",
-        "經濟日報-即時",
-        "鉅亨網-美股國際",
-        "鉅亨網-頭條"
-      ],
-      "sources_count": 4
-    },
-    {
-      "code": "2030",
-      "name": "彰源",
-      "sector": "鋼鐵",
-      "sentiment": "偏多",
-      "events": [],
-      "sources": [
         "自由財經",
-        "鉅亨網-台股",
-        "鉅亨網-美股國際",
-        "鉅亨網-頭條"
+        "鉅亨網-美股國際"
       ],
-      "sources_count": 4
+      "sources_count": 5
     },
     {
       "code": "2317",
@@ -725,105 +659,92 @@
       "sector": "AI伺服器",
       "sentiment": "偏多",
       "events": [
-        "法人買賣超"
+        "法人買賣超",
+        "營收"
       ],
       "sources": [
+        "MOPS-上市重大訊息",
         "TWSE-三大法人",
-        "自由財經",
-        "鉅亨網-台股",
-        "鉅亨網-頭條"
-      ],
-      "sources_count": 4
-    },
-    {
-      "code": "4960",
-      "name": "誠美材",
-      "sector": "光電",
-      "sentiment": "中性",
-      "events": [],
-      "sources": [
         "中央社-財經",
-        "自由財經",
-        "鉅亨網-台股",
-        "鉅亨網-頭條"
+        "經濟日報-即時"
       ],
       "sources_count": 4
     },
     {
-      "code": "6488",
-      "name": "環球晶",
-      "sector": "半導體",
+      "code": "2753",
+      "name": "八方雲集",
+      "sector": "觀光餐旅",
       "sentiment": "中性",
       "events": [
-        "併購/募資",
-        "擴產投資"
+        "法說會"
       ],
       "sources": [
+        "MOPS-上市重大訊息",
+        "中央社-財經",
         "經濟日報-即時",
-        "鉅亨網-台股",
-        "鉅亨網-頭條"
+        "自由財經"
       ],
-      "sources_count": 3
+      "sources_count": 4
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "sector": "塑化",
+      "sentiment": "偏空",
+      "events": [
+        "法人買賣超",
+        "訂單"
+      ],
+      "sources": [
+        "MoneyDJ-即時",
+        "TWSE-三大法人"
+      ],
+      "sources_count": 2
     },
     {
       "code": "2891",
       "name": "中信金",
       "sector": "金融",
-      "sentiment": "偏多",
+      "sentiment": "中性",
       "events": [
         "法人買賣超"
       ],
       "sources": [
-        "TWSE-三大法人",
-        "鉅亨網-台股",
-        "鉅亨網-頭條"
+        "MOPS-上市重大訊息",
+        "TWSE-三大法人"
       ],
-      "sources_count": 3
+      "sources_count": 2
     },
     {
-      "code": "6446",
-      "name": "藥華藥",
-      "sector": "生技醫療",
-      "sentiment": "中性",
-      "events": [],
-      "sources": [
-        "中央社-財經",
-        "鉅亨網-台股",
-        "鉅亨網-頭條"
-      ],
-      "sources_count": 3
-    },
-    {
-      "code": "2889",
-      "name": "國票金",
-      "sector": "金融保險",
-      "sentiment": "中性",
+      "code": "5434",
+      "name": "崇越",
+      "sector": "電子通路",
+      "sentiment": "偏多",
       "events": [
-        "併購/募資",
         "法說會",
-        "總經/政策",
-        "股利/除權息",
+        "營收",
         "財報"
       ],
       "sources": [
-        "自由財經",
-        "鉅亨網-台股",
-        "鉅亨網-頭條"
+        "MOPS-上市重大訊息",
+        "經濟日報-即時"
       ],
-      "sources_count": 3
+      "sources_count": 2
     },
     {
-      "code": "1453",
-      "name": "大將",
-      "sector": "建材營造",
-      "sentiment": "中性",
-      "events": [],
+      "code": "1309",
+      "name": "台達化",
+      "sector": "塑膠",
+      "sentiment": "偏多",
+      "events": [
+        "營收",
+        "訂單"
+      ],
       "sources": [
-        "中央社-財經",
-        "經濟日報-即時",
+        "MOPS-上市重大訊息",
         "自由財經"
       ],
-      "sources_count": 3
+      "sources_count": 2
     },
     {
       "code": "2882",
@@ -834,144 +755,103 @@
         "法人買賣超"
       ],
       "sources": [
-        "TWSE-三大法人",
-        "鉅亨網-台股",
-        "鉅亨網-頭條"
-      ],
-      "sources_count": 3
-    },
-    {
-      "code": "2015",
-      "name": "豐興",
-      "sector": "鋼鐵",
-      "sentiment": "偏空",
-      "events": [
-        "併購/募資",
-        "目標價/評等"
-      ],
-      "sources": [
         "MOPS-上市重大訊息",
-        "鉅亨網-台股",
-        "鉅亨網-頭條"
-      ],
-      "sources_count": 3
-    },
-    {
-      "code": "1473",
-      "name": "台南",
-      "sector": "紡織纖維",
-      "sentiment": "中性",
-      "events": [
-        "法說會",
-        "訂單"
-      ],
-      "sources": [
-        "自由財經",
-        "鉅亨網-台股",
-        "鉅亨網-頭條"
-      ],
-      "sources_count": 3
-    },
-    {
-      "code": "8299",
-      "name": "群聯",
-      "sector": "記憶體",
-      "sentiment": "中性",
-      "events": [
-        "社群熱議"
-      ],
-      "sources": [
-        "PTT-Stock板",
-        "鉅亨網-台股",
-        "鉅亨網-頭條"
-      ],
-      "sources_count": 3
-    },
-    {
-      "code": "2524",
-      "name": "京城",
-      "sector": "建材營造",
-      "sentiment": "中性",
-      "events": [],
-      "sources": [
-        "自由財經",
-        "鉅亨網-台股",
-        "鉅亨網-頭條"
-      ],
-      "sources_count": 3
-    },
-    {
-      "code": "3036",
-      "name": "文曄",
-      "sector": "電子通路",
-      "sentiment": "偏多",
-      "events": [
-        "法人買賣超",
-        "目標價/評等"
-      ],
-      "sources": [
-        "TWSE-三大法人",
-        "鉅亨網-台股"
+        "TWSE-三大法人"
       ],
       "sources_count": 2
     },
     {
-      "code": "1301",
-      "name": "台塑",
-      "sector": "塑化",
-      "sentiment": "中性",
+      "code": "2890",
+      "name": "永豐金",
+      "sector": "金融",
+      "sentiment": "偏空",
       "events": [
         "法人買賣超"
       ],
       "sources": [
-        "TWSE-三大法人",
+        "MOPS-上市重大訊息",
+        "TWSE-三大法人"
+      ],
+      "sources_count": 2
+    },
+    {
+      "code": "1710",
+      "name": "東聯",
+      "sector": "化學",
+      "sentiment": "中性",
+      "events": [
+        "法說會",
+        "財報"
+      ],
+      "sources": [
+        "MOPS-上市重大訊息",
         "經濟日報-即時"
       ],
       "sources_count": 2
     },
     {
-      "code": "1303",
-      "name": "南亞",
-      "sector": "塑化",
+      "code": "1232",
+      "name": "大統益",
+      "sector": "食品",
       "sentiment": "中性",
-      "events": [
-        "法人買賣超"
-      ],
+      "events": [],
       "sources": [
-        "TWSE-三大法人",
-        "中央社-財經"
+        "中央社-財經",
+        "經濟日報-即時"
+      ],
+      "sources_count": 2
+    },
+    {
+      "code": "6472",
+      "name": "保瑞",
+      "sector": "生技醫療",
+      "sentiment": "中性",
+      "events": [],
+      "sources": [
+        "中央社-財經",
+        "經濟日報-即時"
       ],
       "sources_count": 2
     }
   ],
   "swing_picks": [
     {
-      "code": "2332",
-      "name": "友訊",
-      "sector": "通信網路",
+      "code": "3036",
+      "name": "文曄",
+      "sector": "電子通路",
       "setup": "突破確認",
-      "score": 87.5,
-      "close": 19.45,
-      "stop": 16.8,
+      "score": 88.6,
+      "close": 191.5,
+      "stop": 160.0,
       "signals": "突破確認、均線多頭、量價配合、近20日高"
     },
     {
-      "code": "2548",
-      "name": "華固",
-      "sector": "建材營造",
+      "code": "3380",
+      "name": "明泰",
+      "sector": "通信網路",
       "setup": "突破確認",
-      "score": 87.5,
-      "close": 107.0,
-      "stop": 95.7,
-      "signals": "突破確認、均線多頭、量價配合、近20日高、MA20>MA60"
+      "score": 79.3,
+      "close": 30.55,
+      "stop": 25.2,
+      "signals": "突破確認、均線多頭、量價配合、近20日高"
+    },
+    {
+      "code": "2485",
+      "name": "兆赫",
+      "sector": "通信網路",
+      "setup": "突破確認",
+      "score": 67.9,
+      "close": 36.4,
+      "stop": 26.6,
+      "signals": "突破確認、均線多頭、量價配合、近20日高"
     },
     {
       "code": "2352",
       "name": "佳世達",
       "sector": "電腦及週邊",
       "setup": "突破確認",
-      "score": 62.5,
-      "close": 28.3,
+      "score": 53.6,
+      "close": 28.35,
       "stop": 23.75,
       "signals": "突破確認、均線多頭、量價配合、近20日高"
     },
@@ -980,39 +860,9 @@
       "name": "廣達",
       "sector": "電腦及週邊",
       "setup": "突破確認",
-      "score": 55.0,
-      "close": 285.5,
+      "score": 49.3,
+      "close": 286.5,
       "stop": 253.5,
-      "signals": "突破確認、均線多頭、量價配合、近20日高"
-    },
-    {
-      "code": "2501",
-      "name": "國建",
-      "sector": "建材營造",
-      "setup": "突破確認",
-      "score": 53.8,
-      "close": 22.65,
-      "stop": 20.95,
-      "signals": "突破確認、均線多頭、量價配合、近20日高、MA20>MA60"
-    },
-    {
-      "code": "1503",
-      "name": "士電",
-      "sector": "電機機械",
-      "setup": "突破確認",
-      "score": 50.6,
-      "close": 169.5,
-      "stop": 150.0,
-      "signals": "突破確認、均線多頭、量價配合、近20日高"
-    },
-    {
-      "code": "2542",
-      "name": "興富發",
-      "sector": "建材營造",
-      "setup": "突破確認",
-      "score": 30.6,
-      "close": 38.6,
-      "stop": 37.15,
       "signals": "突破確認、均線多頭、量價配合、近20日高"
     },
     {
@@ -1020,16 +870,26 @@
       "name": "大同",
       "sector": "電機機械",
       "setup": "突破確認",
-      "score": 22.5,
-      "close": 25.35,
+      "score": 36.4,
+      "close": 25.85,
       "stop": 22.5,
+      "signals": "突破確認、均線多頭、量價配合、近20日高"
+    },
+    {
+      "code": "1590",
+      "name": "亞德客-KY",
+      "sector": "電機機械",
+      "setup": "突破確認",
+      "score": 25.0,
+      "close": 1035.0,
+      "stop": 898.0,
       "signals": "突破確認、均線多頭、量價配合、近20日高"
     }
   ],
   "upstream_dates": {
-    "rotation": "2026-12-21",
-    "momentum": "2026-12-21",
-    "news": "2026-12-21",
-    "swing": "2026-12-21"
+    "rotation": "2026-12-22",
+    "momentum": "2026-12-22",
+    "news": "2026-12-22",
+    "swing": "2026-12-22"
   }
 }
