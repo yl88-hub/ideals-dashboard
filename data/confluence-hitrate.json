@@ -1,7 +1,6 @@
 {
-  "asof": "2026-12-30",
+  "asof": "2026-12-31",
   "plan_dates": [
-    "2026-09-30",
     "2026-10-01",
     "2026-10-02",
     "2026-10-05",
@@ -60,65 +59,66 @@
     "2026-12-24",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "min_sample": 30,
   "min_days": 20,
   "cost_round": 0.006,
   "horizon": 5,
-  "n_signals": 92,
-  "n_completed": 92,
+  "n_signals": 85,
+  "n_completed": 85,
   "n_pending": 0,
   "n_no_price": 0,
   "n_no_bench": 0,
   "sample_ok": false,
   "star_basis": "rightside_rank",
-  "headline": "樣本不足（⭐⭐⭐ 已完成 36 筆／14 個訊號日；需 30 筆且 20 日），不下結論",
+  "headline": "樣本不足（⭐⭐⭐ 已完成 33 筆／13 個訊號日；需 30 筆且 20 日），不下結論",
   "stars3": {
-    "n": 36,
-    "n_days": 14,
-    "win_rate": 0.306,
-    "mean_return": -0.012735,
-    "mean_excess": 0.013354,
+    "n": 33,
+    "n_days": 13,
+    "win_rate": 0.303,
+    "mean_return": -0.015792,
+    "mean_excess": 0.016164,
     "worst": -0.149363,
     "sample_ok": false
   },
   "by_stars": {
     "1": {
-      "n": 24,
-      "n_days": 12,
-      "win_rate": 0.333,
-      "mean_return": -0.00961,
-      "mean_excess": 0.020229,
+      "n": 22,
+      "n_days": 11,
+      "win_rate": 0.318,
+      "mean_return": -0.011207,
+      "mean_excess": 0.02484,
       "worst": -0.174992,
       "sample_ok": false
     },
     "2": {
-      "n": 32,
-      "n_days": 13,
-      "win_rate": 0.406,
-      "mean_return": -0.011416,
-      "mean_excess": 0.016215,
+      "n": 30,
+      "n_days": 12,
+      "win_rate": 0.4,
+      "mean_return": -0.014624,
+      "mean_excess": 0.017413,
       "worst": -0.105122,
       "sample_ok": false
     },
     "3": {
-      "n": 36,
-      "n_days": 14,
-      "win_rate": 0.306,
-      "mean_return": -0.012735,
-      "mean_excess": 0.013354,
+      "n": 33,
+      "n_days": 13,
+      "win_rate": 0.303,
+      "mean_return": -0.015792,
+      "mean_excess": 0.016164,
       "worst": -0.149363,
       "sample_ok": false
     }
   },
   "by_light": {
     "green": {
-      "n": 71,
-      "n_days": 10,
-      "win_rate": 0.352,
-      "mean_return": -0.009644,
-      "mean_excess": 0.012661,
+      "n": 64,
+      "n_days": 9,
+      "win_rate": 0.344,
+      "mean_return": -0.013074,
+      "mean_excess": 0.015877,
       "worst": -0.105379,
       "sample_ok": false
     },
@@ -143,11 +143,11 @@
   },
   "by_rightside": {
     "yes": {
-      "n": 92,
-      "n_days": 14,
-      "win_rate": 0.348,
-      "mean_return": -0.011461,
-      "mean_excess": 0.016142,
+      "n": 85,
+      "n_days": 13,
+      "win_rate": 0.341,
+      "mean_return": -0.014193,
+      "mean_excess": 0.018851,
       "worst": -0.174992,
       "sample_ok": false
     },
@@ -162,33 +162,33 @@
     }
   },
   "green_stars3": {
-    "n": 27,
-    "n_days": 10,
-    "win_rate": 0.296,
-    "mean_return": -0.021664,
-    "mean_excess": 0.000649,
+    "n": 24,
+    "n_days": 9,
+    "win_rate": 0.292,
+    "mean_return": -0.026983,
+    "mean_excess": 0.002925,
     "worst": -0.105379,
     "sample_ok": false
   },
   "same_day": {
     "1": {
-      "days": 12,
-      "mean_edge": 0.010773,
-      "positive_days": 0.667
+      "days": 11,
+      "mean_edge": 0.013003,
+      "positive_days": 0.727
     },
     "2": {
-      "days": 13,
-      "mean_edge": 0.004509,
-      "positive_days": 0.538
+      "days": 12,
+      "mean_edge": 0.003636,
+      "positive_days": 0.5
     },
     "3": {
-      "days": 13,
-      "mean_edge": -0.010602,
-      "positive_days": 0.308
+      "days": 12,
+      "mean_edge": -0.011417,
+      "positive_days": 0.333
     }
   },
   "compare": {
-    "stars3_minus_stars1": -0.006875,
+    "stars3_minus_stars1": -0.008676,
     "tighten_layer1": null,
     "note": "⭐⭐⭐＝右側訊號排名前段（2026-09-28 起）；樣本足夠才與 ⭐ 比較，不足則不調整排序規則"
   },
